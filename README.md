@@ -2,9 +2,7 @@
 
 > Talk to your database in plain English. Get charts, diagrams, and insights instantly.
 
-Built for the **iTech AI Innovation Hackathon 2026** using a LangGraph ReAct agent powered by Google Gemini 2.5 Flash.
 
----
 
 ## Overview
 
